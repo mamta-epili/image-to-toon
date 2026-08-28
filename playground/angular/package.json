@@ -15,8 +15,8 @@
     "@angular/compiler": "^19.2.0",
     "@angular/core": "^19.2.0",
     "@angular/platform-browser": "^19.2.0",
-    "image-to-toon": "0.1.0",
-    "ngx-image-to-toon": "0.1.0",
+    "image-to-toon": "0.1.1",
+    "ngx-image-to-toon": "0.1.1",
     "rxjs": "^7.8.1",
     "zone.js": "~0.15.0"
   },

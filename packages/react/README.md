@@ -1,9 +1,17 @@
 # image-to-toon-react
 
+[![npm](https://img.shields.io/npm/v/image-to-toon-react?color=14b8a6&label=npm)](https://www.npmjs.com/package/image-to-toon-react)
+[![bundle](https://img.shields.io/bundlephobia/minzip/image-to-toon-react?color=14b8a6&label=minzipped)](https://bundlephobia.com/package/image-to-toon-react)
+[![license](https://img.shields.io/npm/l/image-to-toon-react?color=14b8a6)](https://github.com/mamta-epili/image-to-toon/blob/main/LICENSE)
+
 React bindings for [`image-to-toon`](https://www.npmjs.com/package/image-to-toon) —
 a `useCaricature()` hook and a batteries-included `<CaricatureGenerator />` component.
 
-**[Try it live → https://mamta-epili.github.io/image-to-toon/](https://mamta-epili.github.io/image-to-toon/)**
+### ▶︎ [Try it in the live playground →](https://mamta-epili.github.io/image-to-toon/)
+
+Upload a photo, switch styles, drag the sliders, download the result. Everything runs in your
+browser — no upload, no account, no key.
+
 
 ```bash
 npm i image-to-toon-react

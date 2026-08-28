@@ -1,9 +1,17 @@
 # image-to-toon
 
-Framework-agnostic caricature / cartoon image transformation engine, built on Canvas.
-Zero runtime dependencies, ESM + CJS builds, full TypeScript declarations.
+[![npm](https://img.shields.io/npm/v/image-to-toon?color=14b8a6&label=npm)](https://www.npmjs.com/package/image-to-toon)
+[![bundle](https://img.shields.io/bundlephobia/minzip/image-to-toon?color=14b8a6&label=minzipped)](https://bundlephobia.com/package/image-to-toon)
+[![license](https://img.shields.io/npm/l/image-to-toon?color=14b8a6)](https://github.com/mamta-epili/image-to-toon/blob/main/LICENSE)
 
-**[Try it live → https://mamta-epili.github.io/image-to-toon/](https://mamta-epili.github.io/image-to-toon/)**
+Turn a photo into cartoon, comic, painterly or sketch art — in the browser, on Canvas, with zero
+runtime dependencies. ESM + CJS builds, full TypeScript declarations.
+
+### ▶︎ [Try it in the live playground →](https://mamta-epili.github.io/image-to-toon/)
+
+Upload a photo, switch styles, drag the sliders, download the result. Everything runs in your
+browser — no upload, no account, no key.
+
 
 ```bash
 npm i image-to-toon

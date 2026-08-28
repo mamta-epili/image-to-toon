@@ -3,8 +3,16 @@
 Cross-framework caricature / cartoon image transformation toolkit — a framework-agnostic
 Canvas engine plus first-class React and Angular bindings, and three interactive playgrounds.
 
-**[Try it live → https://mamta-epili.github.io/image-to-toon/](https://mamta-epili.github.io/image-to-toon/)** — upload a photo, switch styles, drag the sliders, download the result.
-Everything runs in your browser; no image is uploaded anywhere.
+[![npm](https://img.shields.io/npm/v/image-to-toon?color=14b8a6&label=image-to-toon)](https://www.npmjs.com/package/image-to-toon)
+[![npm](https://img.shields.io/npm/v/image-to-toon-react?color=14b8a6&label=image-to-toon-react)](https://www.npmjs.com/package/image-to-toon-react)
+[![npm](https://img.shields.io/npm/v/ngx-image-to-toon?color=14b8a6&label=ngx-image-to-toon)](https://www.npmjs.com/package/ngx-image-to-toon)
+[![CI](https://github.com/mamta-epili/image-to-toon/actions/workflows/ci.yml/badge.svg)](https://github.com/mamta-epili/image-to-toon/actions/workflows/ci.yml)
+
+### ▶︎ [Try it in the live playground →](https://mamta-epili.github.io/image-to-toon/)
+
+Upload a photo, switch styles, drag the sliders, download the result. Everything runs in your
+browser — no upload, no account, no key.
+
 
 | Package | Install | What it gives you |
 | --- | --- | --- |

@@ -1,7 +1,7 @@
 {
   "name": "image-to-toon-react",
-  "version": "0.1.0",
-  "description": "React hook and component for caricature / cartoon image transformation.",
+  "version": "0.1.1",
+  "description": "React hook and drop-in component for cartoon, comic and painterly photo effects. Runs in the browser.",
   "license": "MIT",
   "type": "module",
   "sideEffects": false,
@@ -37,7 +37,7 @@
     "clean": "rimraf dist .turbo"
   },
   "dependencies": {
-    "image-to-toon": "0.1.0"
+    "image-to-toon": "0.1.1"
   },
   "peerDependencies": {
     "react": ">=17",

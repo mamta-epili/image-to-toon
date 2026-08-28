@@ -1,9 +1,17 @@
 # ngx-image-to-toon
 
+[![npm](https://img.shields.io/npm/v/ngx-image-to-toon?color=14b8a6&label=npm)](https://www.npmjs.com/package/ngx-image-to-toon)
+[![bundle](https://img.shields.io/bundlephobia/minzip/ngx-image-to-toon?color=14b8a6&label=minzipped)](https://bundlephobia.com/package/ngx-image-to-toon)
+[![license](https://img.shields.io/npm/l/ngx-image-to-toon?color=14b8a6)](https://github.com/mamta-epili/image-to-toon/blob/main/LICENSE)
+
 Angular bindings for [`image-to-toon`](https://www.npmjs.com/package/image-to-toon) —
 an injectable `CaricatureService` and the standalone `<ngx-caricature-generator>` component.
 
-**[Try it live → https://mamta-epili.github.io/image-to-toon/](https://mamta-epili.github.io/image-to-toon/)**
+### ▶︎ [Try it in the live playground →](https://mamta-epili.github.io/image-to-toon/)
+
+Upload a photo, switch styles, drag the sliders, download the result. Everything runs in your
+browser — no upload, no account, no key.
+
 
 ```bash
 npm i ngx-image-to-toon

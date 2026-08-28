@@ -24,7 +24,7 @@ importers:
   packages/angular:
     dependencies:
       image-to-toon:
-        specifier: 0.1.0
+        specifier: 0.1.1
         version: link:../core
       tslib:
         specifier: ^2.8.1
@@ -74,7 +74,7 @@ importers:
   packages/react:
     dependencies:
       image-to-toon:
-        specifier: 0.1.0
+        specifier: 0.1.1
         version: link:../core
     devDependencies:
       '@types/react':
@@ -111,10 +111,10 @@ importers:
         specifier: ^19.2.0
         version: 19.2.25(@angular/common@19.2.25(@angular/core@19.2.25(rxjs@7.8.2)(zone.js@0.15.1))(rxjs@7.8.2))(@angular/core@19.2.25(rxjs@7.8.2)(zone.js@0.15.1))
       image-to-toon:
-        specifier: 0.1.0
+        specifier: 0.1.1
         version: link:../../packages/core
       ngx-image-to-toon:
-        specifier: 0.1.0
+        specifier: 0.1.1
         version: link:../../packages/angular
       rxjs:
         specifier: ^7.8.1
@@ -139,10 +139,10 @@ importers:
   playground/react:
     dependencies:
       image-to-toon:
-        specifier: 0.1.0
+        specifier: 0.1.1
         version: link:../../packages/core
       image-to-toon-react:
-        specifier: 0.1.0
+        specifier: 0.1.1
         version: link:../../packages/react
       react:
         specifier: ^18.3.1
@@ -173,7 +173,7 @@ importers:
   playground/vanilla:
     dependencies:
       image-to-toon:
-        specifier: 0.1.0
+        specifier: 0.1.1
         version: link:../../packages/core
     devDependencies:
       '@types/node':
