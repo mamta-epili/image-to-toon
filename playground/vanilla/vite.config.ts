@@ -6,7 +6,7 @@ import { fileURLToPath } from 'node:url';
 export default defineConfig({
   resolve: {
     alias: {
-      '@code_with_me/image-to-toon-core': fileURLToPath(new URL('../../packages/core/src/index.ts', import.meta.url)),
+      'image-to-toon': fileURLToPath(new URL('../../packages/core/src/index.ts', import.meta.url)),
     },
   },
   server: { port: 5170 },

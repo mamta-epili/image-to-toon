@@ -23,7 +23,7 @@ import {
   type PresetName,
   type SegmentationDriver,
   type ValidationOptionsInput,
-} from '@code_with_me/image-to-toon-core';
+} from 'image-to-toon';
 import { CaricatureService } from './caricature.service';
 
 /**

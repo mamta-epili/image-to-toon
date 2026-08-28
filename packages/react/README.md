@@ -1,12 +1,12 @@
-# @code_with_me/image-to-toon-react
+# image-to-toon-react
 
-React bindings for [`@code_with_me/image-to-toon-core`](https://www.npmjs.com/package/@code_with_me/image-to-toon-core) —
+React bindings for [`image-to-toon`](https://www.npmjs.com/package/image-to-toon) —
 a `useCaricature()` hook and a batteries-included `<CaricatureGenerator />` component.
 
 **[Try it live → https://mamta-epili.github.io/image-to-toon/](https://mamta-epili.github.io/image-to-toon/)**
 
 ```bash
-npm i @code_with_me/image-to-toon-react
+npm i image-to-toon-react
 ```
 
 React 17, 18 and 19 are supported (peer dependency `react >= 17`).
@@ -14,7 +14,7 @@ React 17, 18 and 19 are supported (peer dependency `react >= 17`).
 ## Drop-in component
 
 ```tsx
-import { CaricatureGenerator } from '@code_with_me/image-to-toon-react';
+import { CaricatureGenerator } from 'image-to-toon-react';
 
 <CaricatureGenerator
   config={{ mode: 'color', posterizeLevels: 6 }}
@@ -67,7 +67,7 @@ with a name — the same shape the built-ins use, so anything you can set in `up
 Import `PRESETS` from the core package to extend a built-in rather than start from scratch:
 
 ```tsx
-import { PRESETS } from '@code_with_me/image-to-toon-core';
+import { PRESETS } from 'image-to-toon';
 
 const bolder = { name: 'bold-comic', label: 'Bold comic', config: { ...PRESETS.comic, edgeThickness: 3 } };
 ```

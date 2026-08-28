@@ -1,5 +1,5 @@
 /**
- * Public type surface for @code_with_me/image-to-toon-core.
+ * Public type surface for image-to-toon.
  */
 
 /** Rendering mode of the stylization pipeline. */

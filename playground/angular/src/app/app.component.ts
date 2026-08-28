@@ -14,7 +14,7 @@ import {
   type ExportFormat,
   type PresetName,
   type PresetOption,
-} from '@code_with_me/ngx-image-to-toon';
+} from 'ngx-image-to-toon';
 
 /**
  * A preset is only ever a partial config, so custom ones need no component

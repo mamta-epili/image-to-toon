@@ -8,8 +8,8 @@ export default defineConfig({
   plugins: [react()],
   resolve: {
     alias: {
-      '@code_with_me/image-to-toon-core': fileURLToPath(new URL('../../packages/core/src/index.ts', import.meta.url)),
-      '@code_with_me/image-to-toon-react': fileURLToPath(new URL('../../packages/react/src/index.ts', import.meta.url)),
+      'image-to-toon': fileURLToPath(new URL('../../packages/core/src/index.ts', import.meta.url)),
+      'image-to-toon-react': fileURLToPath(new URL('../../packages/react/src/index.ts', import.meta.url)),
     },
   },
   server: { port: 5171 },

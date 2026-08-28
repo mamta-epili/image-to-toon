@@ -5,8 +5,8 @@
     "jsx": "react-jsx",
     "types": ["vite/client", "node"],
     "paths": {
-      "@code_with_me/image-to-toon-core": ["../../packages/core/src/index.ts"],
-      "@code_with_me/image-to-toon-react": ["../../packages/react/src/index.ts"]
+      "image-to-toon": ["../../packages/core/src/index.ts"],
+      "image-to-toon-react": ["../../packages/react/src/index.ts"]
     }
   },
   "include": ["src/**/*.ts", "src/**/*.tsx", "vite.config.ts"]

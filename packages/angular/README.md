@@ -1,12 +1,12 @@
-# @code_with_me/ngx-image-to-toon
+# ngx-image-to-toon
 
-Angular bindings for [`@code_with_me/image-to-toon-core`](https://www.npmjs.com/package/@code_with_me/image-to-toon-core) —
+Angular bindings for [`image-to-toon`](https://www.npmjs.com/package/image-to-toon) —
 an injectable `CaricatureService` and the standalone `<ngx-caricature-generator>` component.
 
 **[Try it live → https://mamta-epili.github.io/image-to-toon/](https://mamta-epili.github.io/image-to-toon/)**
 
 ```bash
-npm i @code_with_me/ngx-image-to-toon
+npm i ngx-image-to-toon
 ```
 
 Angular 16+ (standalone APIs and signals). Ships Ivy partial-compiled FESM2022 via ng-packagr.
@@ -15,7 +15,7 @@ Angular 16+ (standalone APIs and signals). Ships Ivy partial-compiled FESM2022 v
 
 ```ts
 import { Component } from '@angular/core';
-import { NgxCaricatureGeneratorComponent } from '@code_with_me/ngx-image-to-toon';
+import { NgxCaricatureGeneratorComponent } from 'ngx-image-to-toon';
 
 @Component({
   selector: 'app-root',

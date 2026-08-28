@@ -34,7 +34,7 @@ jobs:
       - run: pnpm install --frozen-lockfile
 
       - name: Test the core pipeline
-        run: pnpm --filter @code_with_me/image-to-toon-core build && pnpm test
+        run: pnpm --filter image-to-toon build && pnpm test
 
       # Pages serves from /<repo>/, so the bundle needs that base path.
       - name: Build the React playground

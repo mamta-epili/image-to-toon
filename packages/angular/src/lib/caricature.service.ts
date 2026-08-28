@@ -20,7 +20,7 @@ import {
   type BackgroundType,
   type PresetName,
   type SegmentationDriver,
-} from '@code_with_me/image-to-toon-core';
+} from 'image-to-toon';
 
 /**
  * Injectable wrapper around `CaricatureEngine`, exposing state as both an RxJS

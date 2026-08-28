@@ -1,4 +1,4 @@
-# @code_with_me/image-to-toon-core
+# image-to-toon
 
 Framework-agnostic caricature / cartoon image transformation engine, built on Canvas.
 Zero runtime dependencies, ESM + CJS builds, full TypeScript declarations.
@@ -6,11 +6,11 @@ Zero runtime dependencies, ESM + CJS builds, full TypeScript declarations.
 **[Try it live → https://mamta-epili.github.io/image-to-toon/](https://mamta-epili.github.io/image-to-toon/)**
 
 ```bash
-npm i @code_with_me/image-to-toon-core
+npm i image-to-toon
 ```
 
 ```ts
-import { CaricatureEngine } from '@code_with_me/image-to-toon-core';
+import { CaricatureEngine } from 'image-to-toon';
 
 const engine = new CaricatureEngine({ config: { mode: 'color', posterizeLevels: 6 } });
 
@@ -26,7 +26,7 @@ const row = await engine.toJSON({ format: 'webp' });          // ready for a dat
 One-shot helpers:
 
 ```ts
-import { toonify, toonifyToDataUrl } from '@code_with_me/image-to-toon-core';
+import { toonify, toonifyToDataUrl } from 'image-to-toon';
 
 const { canvas } = await toonify(file, { mode: 'grayscale' });
 const dataUrl = await toonifyToDataUrl(imageUrl, { edgeStrength: 1, posterizeLevels: 4 });
@@ -82,7 +82,7 @@ npm i @mediapipe/tasks-vision
 ```
 
 ```ts
-import { createMediaPipeSegmentation } from '@code_with_me/image-to-toon-core';
+import { createMediaPipeSegmentation } from 'image-to-toon';
 engine.setSegmentation(createMediaPipeSegmentation());
 ```
 
@@ -174,7 +174,7 @@ Filters restyle a photo; they cannot redraw a face with an exaggerated head and 
 caricature artist does. For that, route processing through a generative model:
 
 ```ts
-import { createReplicateDriver, createHuggingFaceDriver } from '@code_with_me/image-to-toon-core';
+import { createReplicateDriver, createHuggingFaceDriver } from 'image-to-toon';
 
 // Browsers cannot call api.replicate.com directly — proxy it, and keep the token there.
 engine.setDriver(createReplicateDriver({ url: '/api/replicate', version: '<model-version-id>' }));
@@ -185,7 +185,7 @@ engine.setDriver(null);        // back to local canvas processing
 Or wire any endpoint or SDK yourself:
 
 ```ts
-import { CaricatureEngine, createRemoteAIDriver, createCustomDriver } from '@code_with_me/image-to-toon-core';
+import { CaricatureEngine, createRemoteAIDriver, createCustomDriver } from 'image-to-toon';
 
 const remote = createRemoteAIDriver({
   url: '/api/toonify',
@@ -209,7 +209,7 @@ engine.setDriver(custom);  // or null to go back to local processing
 Every pixel operation is exported and works on plain `ImageData` — main thread, worker, or Node:
 
 ```ts
-import { stylize, kuwahara, posterizeCel, sobelGradientColor, nonMaxSuppress, hysteresis } from '@code_with_me/image-to-toon-core';
+import { stylize, kuwahara, posterizeCel, sobelGradientColor, nonMaxSuppress, hysteresis } from 'image-to-toon';
 
 stylize(imageData, config);                 // the whole pipeline, in place
 kuwahara(imageData, 4);                     // edge-preserving smoothing
@@ -225,8 +225,8 @@ Also available: `posterize`, `boxBlur`, `adjustColor`, `toGrayscale`, `grayscale
 
 ## Framework bindings
 
-- React — [`@code_with_me/image-to-toon-react`](https://www.npmjs.com/package/@code_with_me/image-to-toon-react)
-- Angular — [`@code_with_me/ngx-image-to-toon`](https://www.npmjs.com/package/@code_with_me/ngx-image-to-toon)
+- React — [`image-to-toon-react`](https://www.npmjs.com/package/image-to-toon-react)
+- Angular — [`ngx-image-to-toon`](https://www.npmjs.com/package/ngx-image-to-toon)
 
 Full monorepo docs and interactive playgrounds: <https://github.com/mamta-epili/image-to-toon#readme>
 

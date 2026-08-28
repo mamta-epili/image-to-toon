@@ -7,8 +7,8 @@ import {
   type CaricatureConfigInput,
   type CaricatureStyle,
   type ExportFormat,
-} from '@code_with_me/image-to-toon-core';
-import { CaricatureGenerator, useCaricature } from '@code_with_me/image-to-toon-react';
+} from 'image-to-toon';
+import { CaricatureGenerator, useCaricature } from 'image-to-toon-react';
 
 interface Slider {
   key: keyof CaricatureConfig;

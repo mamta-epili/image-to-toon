@@ -8,9 +8,9 @@ Everything runs in your browser; no image is uploaded anywhere.
 
 | Package | Install | What it gives you |
 | --- | --- | --- |
-| [`@code_with_me/image-to-toon-core`](packages/core) | `npm i @code_with_me/image-to-toon-core` | `CaricatureEngine`, the pixel pipeline, exports, AI driver interface |
-| [`@code_with_me/image-to-toon-react`](packages/react) | `npm i @code_with_me/image-to-toon-react` | `useCaricature()` hook + `<CaricatureGenerator />` |
-| [`@code_with_me/ngx-image-to-toon`](packages/angular) | `npm i @code_with_me/ngx-image-to-toon` | `CaricatureService` + standalone `<ngx-caricature-generator>` |
+| [`image-to-toon`](packages/core) | `npm i image-to-toon` | `CaricatureEngine`, the pixel pipeline, exports, AI driver interface |
+| [`image-to-toon-react`](packages/react) | `npm i image-to-toon-react` | `useCaricature()` hook + `<CaricatureGenerator />` |
+| [`ngx-image-to-toon`](packages/angular) | `npm i ngx-image-to-toon` | `CaricatureService` + standalone `<ngx-caricature-generator>` |
 
 Every package ships ESM **and** CJS builds with complete `.d.ts` declarations
 (the Angular package ships Ivy partial-compiled FESM2022 via ng-packagr).
@@ -79,13 +79,13 @@ Playgrounds alias the package **sources**, so edits to `packages/*` hot-reload w
 ## Quickstart — React
 
 ```bash
-npm install @code_with_me/image-to-toon-react
+npm install image-to-toon-react
 ```
 
 Drop-in component:
 
 ```tsx
-import { CaricatureGenerator } from '@code_with_me/image-to-toon-react';
+import { CaricatureGenerator } from 'image-to-toon-react';
 
 export default function App() {
   return (
@@ -100,7 +100,7 @@ export default function App() {
 Or your own UI with the hook:
 
 ```tsx
-import { useCaricature } from '@code_with_me/image-to-toon-react';
+import { useCaricature } from 'image-to-toon-react';
 
 export function Toonify() {
   const toon = useCaricature({ config: { mode: 'grayscale' }, autoProcess: true });
@@ -138,14 +138,14 @@ export function Toonify() {
 ## Quickstart — Angular
 
 ```bash
-npm install @code_with_me/ngx-image-to-toon
+npm install ngx-image-to-toon
 ```
 
 Drop-in standalone component:
 
 ```ts
 import { Component } from '@angular/core';
-import { NgxCaricatureGeneratorComponent, type CaricatureResult } from '@code_with_me/ngx-image-to-toon';
+import { NgxCaricatureGeneratorComponent, type CaricatureResult } from 'ngx-image-to-toon';
 
 @Component({
   selector: 'app-root',
@@ -170,7 +170,7 @@ Or your own UI with the service:
 ```ts
 import { Component, inject } from '@angular/core';
 import { CommonModule } from '@angular/common';
-import { CaricatureService } from '@code_with_me/ngx-image-to-toon';
+import { CaricatureService } from 'ngx-image-to-toon';
 
 @Component({
   selector: 'app-toonify',
@@ -201,7 +201,7 @@ export class ToonifyComponent {
 ## Quickstart — any framework (or none)
 
 ```ts
-import { CaricatureEngine } from '@code_with_me/image-to-toon-core';
+import { CaricatureEngine } from 'image-to-toon';
 
 const engine = new CaricatureEngine({
   config: { mode: 'color', edgeStrength: 0.9, posterizeLevels: 6 },
@@ -216,7 +216,7 @@ await engine.downloadImage({ fileName: 'toon', format: 'webp' });
 One-shot helpers:
 
 ```ts
-import { toonify, toonifyToDataUrl } from '@code_with_me/image-to-toon-core';
+import { toonify, toonifyToDataUrl } from 'image-to-toon';
 
 const { canvas } = await toonify(file, { mode: 'grayscale' });
 const dataUrl = await toonifyToDataUrl('https://example.com/photo.jpg', { posterizeLevels: 4 });
@@ -321,7 +321,7 @@ npm i @mediapipe/tasks-vision          # optional peer dependency
 ```
 
 ```ts
-import { createMediaPipeSegmentation } from '@code_with_me/image-to-toon-core';
+import { createMediaPipeSegmentation } from 'image-to-toon';
 
 engine.setSegmentation(createMediaPipeSegmentation());
 engine.setBackground('gradient');
@@ -338,7 +338,7 @@ Filters can restyle a photo; they cannot redraw a face with an exaggerated head,
 way a caricature artist does. That needs a generative model, which is what the driver interface is for:
 
 ```ts
-import { createReplicateDriver, createHuggingFaceDriver } from '@code_with_me/image-to-toon-core';
+import { createReplicateDriver, createHuggingFaceDriver } from 'image-to-toon';
 
 // Keep the token server-side and point the driver at your own proxy route.
 engine.setDriver(createReplicateDriver({ url: '/api/replicate', version: '<model-version-id>' }));
@@ -410,7 +410,7 @@ Every failure surfaces as a `CaricatureError` with a typed `code`:
 Any HTTP endpoint can replace the local pipeline:
 
 ```ts
-import { CaricatureEngine, createRemoteAIDriver } from '@code_with_me/image-to-toon-core';
+import { CaricatureEngine, createRemoteAIDriver } from 'image-to-toon';
 
 const driver = createRemoteAIDriver({
   url: '/api/toonify',                       // your backend, proxying Replicate / HuggingFace
@@ -427,7 +427,7 @@ binary image data, or JSON containing `image` / `output` / `url` / `result` as a
 For a custom SDK, implement the interface directly:
 
 ```ts
-import { createCustomDriver } from '@code_with_me/image-to-toon-core';
+import { createCustomDriver } from 'image-to-toon';
 
 const driver = createCustomDriver('replicate', async (blob, ctx) => {
   ctx.onProgress(0.3);
@@ -534,9 +534,9 @@ pnpm dev:angular    # CaricatureService + <ngx-caricature-generator>
 
 ```bash
 pnpm build
-npm publish packages/core --access public
-npm publish packages/react --access public
-npm publish packages/angular/dist --access public   # ng-packagr writes the publishable package here
+npm publish packages/core
+npm publish packages/react
+npm publish packages/angular/dist   # ng-packagr writes the publishable package here
 ```
 
 Bump the three `version` fields together; `react` and `angular` depend on core by exact version.

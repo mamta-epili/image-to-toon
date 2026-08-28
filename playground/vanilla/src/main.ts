@@ -10,7 +10,7 @@ import {
   type CaricatureState,
   type CaricatureStyle,
   type ExportFormat,
-} from '@code_with_me/image-to-toon-core';
+} from 'image-to-toon';
 
 interface Slider {
   key: keyof CaricatureConfig;
@@ -85,7 +85,7 @@ app.innerHTML = `
   <div class="wrap">
     <header class="hero">
       <h1>image&#8209;to&#8209;<span>toon</span> · vanilla playground</h1>
-      <p>Framework-free demo driving <code>@code_with_me/image-to-toon-core</code> directly.</p>
+      <p>Framework-free demo driving <code>image-to-toon</code> directly.</p>
     </header>
 
     <div class="grid">

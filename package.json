@@ -12,13 +12,13 @@
   "scripts": {
     "build": "turbo run build",
     "build:npm": "npm run build:packages && npm run build:playgrounds",
-    "build:packages": "npm run build -w @code_with_me/image-to-toon-core && npm run build -w @code_with_me/image-to-toon-react && npm run build -w @code_with_me/ngx-image-to-toon",
+    "build:packages": "npm run build -w image-to-toon && npm run build -w image-to-toon-react && npm run build -w ngx-image-to-toon",
     "build:playgrounds": "npm run build -w playground-vanilla && npm run build -w playground-react && npm run build -w playground-angular",
     "dev": "turbo run dev",
     "dev:vanilla": "npm run dev -w playground-vanilla",
     "dev:react": "npm run dev -w playground-react",
     "dev:angular": "npm run dev -w playground-angular",
-    "test": "npm run test -w @code_with_me/image-to-toon-core",
+    "test": "npm run test -w image-to-toon",
     "typecheck": "turbo run typecheck",
     "typecheck:npm": "npm run typecheck --workspaces --if-present",
     "clean": "npm run clean --workspaces --if-present && rimraf node_modules"

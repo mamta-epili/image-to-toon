@@ -1,5 +1,5 @@
 {
-  "name": "@code_with_me/ngx-image-to-toon",
+  "name": "ngx-image-to-toon",
   "version": "0.1.0",
   "description": "Angular standalone component and injectable service for caricature / cartoon image transformation.",
   "license": "MIT",
@@ -24,7 +24,7 @@
     "@angular/core": ">=16"
   },
   "dependencies": {
-    "@code_with_me/image-to-toon-core": "0.1.0",
+    "image-to-toon": "0.1.0",
     "tslib": "^2.8.1"
   },
   "devDependencies": {
@@ -36,9 +36,6 @@
     "rxjs": "^7.8.1",
     "typescript": "~5.6.3",
     "zone.js": "~0.15.0"
-  },
-  "publishConfig": {
-    "access": "public"
   },
   "repository": {
     "type": "git",

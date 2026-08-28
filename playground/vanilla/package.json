@@ -11,7 +11,7 @@
     "clean": "rimraf dist .turbo"
   },
   "dependencies": {
-    "@code_with_me/image-to-toon-core": "0.1.0"
+    "image-to-toon": "0.1.0"
   },
   "devDependencies": {
     "@types/node": "^22.10.2",

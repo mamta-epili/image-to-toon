@@ -9,6 +9,6 @@
     "entryFile": "src/public-api.ts"
   },
   "allowedNonPeerDependencies": [
-    "@code_with_me/image-to-toon-core"
+    "image-to-toon"
   ]
 }
