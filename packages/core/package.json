@@ -1,0 +1,74 @@
+{
+  "name": "@code_with_me/image-to-toon-core",
+  "version": "0.1.0",
+  "description": "Framework-agnostic caricature / cartoon image transformation engine (Canvas based) with pluggable AI drivers.",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "caricature",
+    "cartoon",
+    "toon",
+    "sketch",
+    "painting",
+    "background-removal",
+    "image",
+    "canvas",
+    "filter",
+    "kuwahara",
+    "typescript"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "test": "node test/smoke.mjs",
+    "typecheck": "tsc --noEmit",
+    "clean": "rimraf dist .turbo",
+    "samples": "node test/render-samples.mjs"
+  },
+  "devDependencies": {
+    "tsup": "^8.3.5",
+    "typescript": "^5.6.3"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mamta-epili/image-to-toon.git",
+    "directory": "packages/core"
+  },
+  "homepage": "https://github.com/mamta-epili/image-to-toon/tree/main/packages/core#readme",
+  "bugs": {
+    "url": "https://github.com/mamta-epili/image-to-toon/issues"
+  },
+  "author": "Mamta Epili (https://github.com/mamta-epili)",
+  "peerDependencies": {
+    "@mediapipe/tasks-vision": ">=0.10",
+    "@imgly/background-removal": ">=1.5"
+  },
+  "peerDependenciesMeta": {
+    "@mediapipe/tasks-vision": {
+      "optional": true
+    },
+    "@imgly/background-removal": {
+      "optional": true
+    }
+  }
+}

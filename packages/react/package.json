@@ -1,0 +1,67 @@
+{
+  "name": "@code_with_me/image-to-toon-react",
+  "version": "0.1.0",
+  "description": "React hook and component for caricature / cartoon image transformation.",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "react",
+    "caricature",
+    "cartoon",
+    "toon",
+    "image",
+    "canvas",
+    "hook"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "typecheck": "tsc --noEmit",
+    "clean": "rimraf dist .turbo"
+  },
+  "dependencies": {
+    "@code_with_me/image-to-toon-core": "0.1.0"
+  },
+  "peerDependencies": {
+    "react": ">=17",
+    "react-dom": ">=17"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "tsup": "^8.3.5",
+    "typescript": "^5.6.3"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mamta-epili/image-to-toon.git",
+    "directory": "packages/react"
+  },
+  "homepage": "https://github.com/mamta-epili/image-to-toon/tree/main/packages/react#readme",
+  "bugs": {
+    "url": "https://github.com/mamta-epili/image-to-toon/issues"
+  },
+  "author": "Mamta Epili (https://github.com/mamta-epili)"
+}

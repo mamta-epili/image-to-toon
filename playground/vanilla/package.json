@@ -1,0 +1,21 @@
+{
+  "name": "playground-vanilla",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 5170 --open",
+    "build": "vite build",
+    "preview": "vite preview --port 5170",
+    "typecheck": "tsc --noEmit",
+    "clean": "rimraf dist .turbo"
+  },
+  "dependencies": {
+    "@code_with_me/image-to-toon-core": "0.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "typescript": "^5.6.3",
+    "vite": "^6.0.7"
+  }
+}
